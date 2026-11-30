@@ -1,5 +1,5 @@
 requests==2.32.3
-yamllint==1.26.3
+yamllint==1.38.0
 codespell==2.2.1
 mypy==1.15.0
 pylint==3.1.0
